@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(200, 196, 255);
+}
+
+nav {
+    display: flex;
+    height: 60px;
+    background-color: rgb(242, 255, 186);
+}
+
+nav a {
+    text-decoration: none;
+    margin: 10px 50px;
+}
+
+#nav1 {
+    margin-top: 15px;
+    font-size: 20px;
+}
